@@ -33,3 +33,4 @@ template = "homepage.html"
 - [Steve ZMT 's Blog](https://blog.stevezmt.top)
 - [EtaoinWu](https://etaoinwu.com)
 - [Coldin04's Blog](https://blog.cold04.com)
+- [Lite's Blog](https://blog.lite.rip)
